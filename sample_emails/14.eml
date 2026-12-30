@@ -1,0 +1,15 @@
+From: sales@ironline.example
+To: purchasing@warehouse.example
+Subject: Invoice IE-5502
+Date: Thu, 26 Nov 2026 09:00:00 +0000
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Invoice Number: IE-5502
+PO Number: PO-1004
+Invoice Date: 2026-11-26
+
+Item: BAT-36V | 2 | $2450.00
+
+Total: $4,900.00

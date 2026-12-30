@@ -1,0 +1,9 @@
+From: sales@ironline.example
+To: purchasing@warehouse.example
+Subject: Shipping delay PO-1004
+Date: Wed, 18 Nov 2026 09:00:00 +0000
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+PO-1004 is delayed by our carrier. New delivery date: 2026-11-25

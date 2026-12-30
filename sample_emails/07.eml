@@ -1,0 +1,16 @@
+From: orders@northstarsafety.example
+To: purchasing@warehouse.example
+Subject: Invoice NS-884
+Date: Sat, 14 Nov 2026 09:00:00 +0000
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Invoice Number: NS-884
+PO Number: PO-1003
+Invoice Date: 2026-11-14
+
+Item: GLV-L | 300 | $2.35
+Item: VEST-HI | 40 | $8.25
+
+Total: $1,035.00

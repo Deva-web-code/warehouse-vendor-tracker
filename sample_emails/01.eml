@@ -1,0 +1,9 @@
+From: orders@badgerpallet.example
+To: purchasing@warehouse.example
+Subject: Order confirmation PO-1001
+Date: Tue, 03 Nov 2026 09:00:00 +0000
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Thank you for your order. PO-1001 is confirmed for delivery by November 10.

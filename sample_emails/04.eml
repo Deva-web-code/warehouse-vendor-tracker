@@ -1,0 +1,9 @@
+From: sales@ironline.example
+To: purchasing@warehouse.example
+Subject: Order confirmation PO-1004
+Date: Fri, 06 Nov 2026 09:00:00 +0000
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+PO-1004 is confirmed. Two 36V batteries reserved.

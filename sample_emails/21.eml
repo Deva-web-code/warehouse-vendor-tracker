@@ -1,0 +1,9 @@
+From: service@lakeshorepack.example
+To: purchasing@warehouse.example
+Subject: Invoice for recent order
+Date: Tue, 08 Dec 2026 09:00:00 +0000
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Your invoice is attached as a PDF. Please pay within 30 days.

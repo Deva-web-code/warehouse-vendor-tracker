@@ -1,0 +1,12 @@
+po,vendor,sku,description,qty,unit_price,order_date,expected_date
+PO-1001,Badger Pallet Supply,PAL-4840,48x40 wood pallet,200,11.50,2026-11-02,2026-11-10
+PO-1002,Lakeshore Packaging,FILM-18,18 in stretch film roll,120,9.80,2026-11-03,2026-11-12
+PO-1002,Lakeshore Packaging,BOX-12,12 in corrugated box,1000,0.64,2026-11-03,2026-11-12
+PO-1003,NorthStar Safety,GLV-L,Work gloves (pair),300,2.10,2026-11-04,2026-11-13
+PO-1003,NorthStar Safety,VEST-HI,High-visibility vest,40,8.25,2026-11-04,2026-11-13
+PO-1004,Ironline Equipment,BAT-36V,36V forklift battery,2,2450.00,2026-11-05,2026-11-20
+PO-1005,Badger Pallet Supply,PAL-4840,48x40 wood pallet,300,11.50,2026-11-16,2026-11-24
+PO-1006,Lakeshore Packaging,TAPE-2,2 in carton tape roll,360,1.85,2026-11-17,2026-11-26
+PO-1007,NorthStar Safety,BOOT-10,Safety boots (pair),25,64.00,2026-11-23,2026-12-04
+PO-1008,Ironline Equipment,JACK-55,5500 lb pallet jack,3,389.00,2026-12-01,2026-12-11
+PO-1009,Lakeshore Packaging,LBL-46,4x6 shipping label roll,80,14.25,2026-12-02,2026-12-14

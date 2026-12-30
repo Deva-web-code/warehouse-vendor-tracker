@@ -1,0 +1,15 @@
+From: orders@badgerpallet.example
+To: purchasing@warehouse.example
+Subject: Invoice BP-7710
+Date: Tue, 10 Nov 2026 09:00:00 +0000
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Invoice Number: BP-7710
+PO Number: PO-1001
+Invoice Date: 2026-11-10
+
+Item: PAL-4840 | 200 | $11.50
+
+Total: $2,300.00
